@@ -26,7 +26,7 @@ public class SecurityConfig {
     public SecurityFilterChain filterChain(HttpSecurity http, JwtAuthenticationFilter filter) {
 
         http.authorizeHttpRequests(auth ->
-                        auth.requestMatchers("/h2-console/**", "/login")
+                        auth.requestMatchers("/h2-console/**", "/login", "/refresh")
                                 .permitAll()
                                 .anyRequest()
                                 .authenticated())

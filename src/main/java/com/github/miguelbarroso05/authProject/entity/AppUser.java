@@ -13,7 +13,6 @@ import java.util.List;
 @Entity
 @Data
 @NoArgsConstructor
-@AllArgsConstructor
 @Table(name = "AppUser")
 public class AppUser implements UserDetails {
 
@@ -23,7 +22,6 @@ public class AppUser implements UserDetails {
     @Column(unique = true)
     private String email;
     private String password;
-
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
         return List.of();
